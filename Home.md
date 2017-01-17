@@ -9,4 +9,6 @@
 5. [Apache Tomcat](https://github.com/rohitgangan/Ecommerce-Shop/wiki/Apache-Tomcat)
 6. [Maven](https://github.com/rohitgangan/Ecommerce-Shop/wiki/Maven)
 7. [Spring MVC](https://github.com/rohitgangan/Ecommerce-Shop/wiki/Spring-MVC)
+8. [Hibernate](https://github.com/rohitgangan/Ecommerce-Shop/wiki/Hibernate)
+9. [Spring Webflow](https://github.com/rohitgangan/Ecommerce-Shop/wiki/SpringWebflow)
 
