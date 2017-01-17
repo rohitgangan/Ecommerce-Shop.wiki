@@ -11,3 +11,19 @@
 
 ### Controller:
   Controller is responsible for processing user requests and building appropriate model and passes it to the view for rendering.
+
+
+## The DispatcherServlet
+
+  The Spring Web model-view-controller (MVC) framework is designed around a DispatcherServlet that handles all the HTTP requests and responses. The request processing workflow of the Spring Web MVC DispatcherServlet is illustrated in the following diagram:
+
+![Dispatvher Servlet](https://www.tutorialspoint.com/spring/images/spring_dispatcherservlet.png)
+
+  Following is the sequence of events corresponding to an incoming HTTP request to DispatcherServlet:
+
+1. After receiving an HTTP request, DispatcherServlet consults the HandlerMapping to call the appropriate Controller.
+2. The Controller takes the request and calls the appropriate service methods based on used GET or POST method. The service method will set model data based on defined business logic and returns view name to the DispatcherServlet.
+3. The DispatcherServlet will take help from ViewResolver to pickup the defined view for the request.
+4. Once view is finalized, The DispatcherServlet passes the model data to the view which is finally rendered on the browser.
+
+  All the above mentioned components ie. HandlerMapping, Controller and ViewResolver are parts of WebApplicationContext which is an extension of the plain ApplicationContext with some extra features necessary for web applications.
